@@ -28,7 +28,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(base),
     title: { default: t('title'), template: '%s · Bismuto Nanomedicamentos' },
     description: t('description'),
-    icons: { icon: '/brand/logo.svg' },
     openGraph: { siteName: 'Bismuto Nanomedicamentos', locale, type: 'website' },
     alternates: { languages: { es: '/', en: '/en' } },
     // No indexar mientras el sitio esté en desarrollo.

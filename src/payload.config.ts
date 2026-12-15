@@ -26,7 +26,10 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
-    meta: { titleSuffix: ' · Bismuto Nanomedicamentos' },
+    meta: {
+      titleSuffix: ' · Bismuto Nanomedicamentos',
+      icons: [{ rel: 'icon', type: 'image/x-icon', url: '/favicon.ico' }],
+    },
   },
   collections: [
     InfoRequests,
