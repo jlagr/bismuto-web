@@ -1,0 +1,21 @@
+# Base de datos local para desarrollo.
+# Uso: docker compose up -d
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bismuto
+      POSTGRES_PASSWORD: bismuto
+      POSTGRES_DB: bismuto
+    ports:
+      - '5433:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U bismuto']
+      interval: 5s
+      retries: 10
+
+volumes:
+  pgdata:

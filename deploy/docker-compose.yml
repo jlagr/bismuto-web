@@ -1,0 +1,50 @@
+# Despliegue en Dokploy (tipo "Docker Compose").
+# La imagen se construye en GitHub Actions y se publica en GHCR; aquí solo se ejecuta.
+# Las variables ${...} se definen en la pestaña "Environment" de Dokploy (ver deploy/env.example).
+#
+# No se publican puertos en el host: Traefik (el proxy de Dokploy) enruta el dominio
+# al puerto 3000 del servicio "web". Así no hay choque con BonysTrack en el mismo VPS.
+
+services:
+  web:
+    image: ${WEB_IMAGE:-ghcr.io/jlagr/bismuto-web:latest}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://bismuto:${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD}@db:5432/bismuto
+      PAYLOAD_SECRET: ${PAYLOAD_SECRET:?Define PAYLOAD_SECRET}
+      SITE_URL: ${SITE_URL:?Define SITE_URL, p. ej. https://bismutonanomedicamentos.com}
+      ALLOW_INDEXING: ${ALLOW_INDEXING:-false}
+      SEED_ON_EMPTY: ${SEED_ON_EMPTY:-true}
+      RESEND_API_KEY: ${RESEND_API_KEY:-}
+      EMAIL_FROM: ${EMAIL_FROM:-Bismuto Nanomedicamentos <no-reply@bismutonanomedicamentos.com>}
+      # Límite de memoria de Node para convivir con otros proyectos en un VPS de 2 GB.
+      NODE_OPTIONS: --max-old-space-size=384
+    volumes:
+      - media:/app/media
+    expose:
+      - '3000'
+    mem_limit: 640m
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bismuto
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Define POSTGRES_PASSWORD}
+      POSTGRES_DB: bismuto
+    command: ['postgres', '-c', 'shared_buffers=64MB', '-c', 'max_connections=30']
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U bismuto -d bismuto']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    mem_limit: 256m
+
+volumes:
+  media:
+  pgdata:

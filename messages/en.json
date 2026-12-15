@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "title": "Bismuto Nanomedicamentos · Mexican nanomedicine",
+    "description": "We develop lipophilic bismuth nanoparticles (BisBAL NPs), a platform backed by more than a decade of biomedical research."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "about": "About",
+    "nanomedicine": "Nanomedicine",
+    "research": "Research",
+    "developments": "Developments",
+    "publications": "Publications",
+    "contact": "Contact",
+    "menu": "Open menu",
+    "main": "Main",
+    "language": "Language"
+  },
+  "common": {
+    "requestInfo": "Request information",
+    "seeDevelopments": "Explore our developments",
+    "readMore": "Read more",
+    "seeAll": "See all",
+    "seeSheet": "View details",
+    "seeEvidence": "See evidence",
+    "toBeConfirmed": "To be confirmed",
+    "publication": "View publication"
+  },
+  "home": {
+    "evidenceEyebrow": "Scientific evidence",
+    "evidenceTitle": "Published results against cancer",
+    "evidenceLead": "Every result links to its publication in the library.",
+    "filterAll": "All",
+    "filterLabel": "Filter by model",
+    "devEyebrow": "Development pipeline",
+    "devTitle": "Six formulations with BisBAL NPs as the active ingredient",
+    "devLead": "Each formulation is designed for localized administration according to the type of cancer.",
+    "timelineEyebrow": "Track record",
+    "teamEyebrow": "Who we are",
+    "teamCta": "Meet the team",
+    "pubsEyebrow": "Publications",
+    "pubsTitle": "Scientific library",
+    "researchEyebrow": "Research areas"
+  },
+  "models": {
+    "in-vitro": "In vitro",
+    "murine": "Murine model",
+    "other": "Other"
+  },
+  "stages": {
+    "basic": "Basic research",
+    "preclinical": "Preclinical",
+    "registration": "Registration in process",
+    "available": "Available"
+  },
+  "developments": {
+    "title": "Developments",
+    "lead": "Formulations with lipophilic bismuth nanoparticles at the research stage. None is available for sale or clinical use.",
+    "stage": "Development stage",
+    "gallery": "Image gallery",
+    "showImage": "Show image {n}",
+    "relatedEvidence": "Related evidence",
+    "relatedPubs": "Related publications",
+    "pdf": "Publication (PDF)"
+  },
+  "publications": {
+    "title": "Publications",
+    "lead": "Scientific articles on lipophilic bismuth nanoparticles (BisBAL NPs). PDFs are hosted only when the article license allows it."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about nanomedicine",
+    "lead": "Are you a physician, researcher, distributor or investor, or simply want to know more? Tell us and we will get back to you.",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "location": "Location",
+    "addressPending": "Address to be confirmed",
+    "showMap": "Show interactive map",
+    "mapPending": "Map available once the address is confirmed",
+    "whatsapp": "WhatsApp",
+    "numberPending": "Number to be confirmed",
+    "seeMap": "See on the map"
+  },
+  "form": {
+    "title": "Request information",
+    "required": "Fields marked with * are required.",
+    "iam": "I am… *",
+    "name": "Full name *",
+    "namePh": "Your name",
+    "email": "Email *",
+    "emailPh": "name@email.com",
+    "phone": "Phone",
+    "organization": "Organization",
+    "optional": "(optional)",
+    "orgPh": "Hospital, company, university…",
+    "development": "Development of interest",
+    "general": "General information",
+    "message": "Message *",
+    "messagePh": "How can we help you?",
+    "consentBefore": "I accept the",
+    "consentLink": "privacy notice",
+    "consentAfter": "and the processing of my data to answer this request.",
+    "protected": "Spam protected · your data is not shared",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "success": "Thank you! We received your request with reference {folio}. A copy was sent to your email.",
+    "error": "We could not send your request. Please try again or email us.",
+    "rateLimited": "We received several requests in a row. Please wait a minute and try again.",
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email.",
+      "message": "Please enter your message (at least 10 characters).",
+      "consent": "We need your consent to reply.",
+      "interest": "Please choose an option."
+    }
+  },
+  "interest": {
+    "physician": "Physician / health professional",
+    "institution": "Health institution",
+    "distributor": "Distributor",
+    "researcher": "Researcher",
+    "investor": "Investor",
+    "public": "Patient / general public",
+    "media": "Media"
+  },
+  "footer": {
+    "site": "Site",
+    "info": "Information",
+    "contact": "Contact",
+    "tagline": "develops bismuth nanomedicines in Mexico, grounded in science.",
+    "privacy": "Privacy notice",
+    "terms": "Terms of use",
+    "sanitary": "Health notice",
+    "phonePending": "Phone to be confirmed"
+  },
+  "legal": {
+    "privacy": "Privacy notice",
+    "terms": "Terms of use",
+    "sanitary": "Health notice",
+    "pending": "Text under review. It will be published once the data controller is defined."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "back": "Back to home"
+  }
+}

@@ -1,0 +1,311 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 140 1490 590" role="img" aria-label="Bismuto Nanomedicamentos Vector Logo">
+  <defs>
+    <!-- Orbital Swoosh Gradients -->
+    <linearGradient id="swoosh-top-grad" x1="18%" y1="35%" x2="96%" y2="75%">
+      <stop offset="0%" stop-color="#1A73B8" />
+      <stop offset="48%" stop-color="#0063A8" />
+      <stop offset="100%" stop-color="#2EB7E1" />
+    </linearGradient>
+    <linearGradient id="swoosh-bottom-grad" x1="8%" y1="15%" x2="92%" y2="85%">
+      <stop offset="0%" stop-color="#1A73B8" />
+      <stop offset="52%" stop-color="#0063A8" />
+      <stop offset="100%" stop-color="#2EB7E1" />
+    </linearGradient>
+
+    <!-- 3D Metallic Nanoparticle Gradients -->
+    <radialGradient id="core-metal" cx="38%" cy="32%" r="68%" fx="34%" fy="28%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="28%" stop-color="#F4F7FA" />
+      <stop offset="62%" stop-color="#B8C2CE" />
+      <stop offset="86%" stop-color="#596676" />
+      <stop offset="100%" stop-color="#7B8796" />
+    </radialGradient>
+
+    <radialGradient id="sphere-metal" cx="35%" cy="30%" r="70%" fx="32%" fy="28%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="26%" stop-color="#E4E9EF" />
+      <stop offset="66%" stop-color="#9AA5B4" />
+      <stop offset="92%" stop-color="#4B5665" />
+      <stop offset="100%" stop-color="#6C7785" />
+    </radialGradient>
+
+    <linearGradient id="rod-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B7786" />
+      <stop offset="50%" stop-color="#485260" />
+      <stop offset="100%" stop-color="#8793A2" />
+    </linearGradient>
+    <linearGradient id="rod-highlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <!-- Medical Cross & Accent Divider Gradients -->
+    <linearGradient id="cross-circle-grad" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#1A73B8" />
+      <stop offset="55%" stop-color="#0063A8" />
+      <stop offset="100%" stop-color="#2EB7E1" />
+    </linearGradient>
+    <linearGradient id="divider-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A73B8" />
+      <stop offset="38%" stop-color="#0063A8" />
+      <stop offset="62%" stop-color="#2EB7E1" />
+      <stop offset="76%" stop-color="#C8EEF9" />
+      <stop offset="88%" stop-color="#74D2EE" />
+      <stop offset="100%" stop-color="#D4F2FB" />
+    </linearGradient>
+
+    <clipPath id="core-clip">
+      <circle cx="285" cy="478" r="112" />
+    </clipPath>
+  </defs>
+
+  <g id="layer-swooshes">
+    <!-- Top Orbital Crescent -->
+    <path
+      d="M 244 358 C 350 225 535 152 722 152 C 942 152 1094 258 1166 378 C 1072 268 920 194 714 194 C 522 194 366 266 254 368 Z"
+      fill="url(#swoosh-top-grad)"
+    />
+    <!-- Bottom Orbital Crescent -->
+    <path
+      d="M 88 492 C 26 574 8 674 64 748 C 142 848 338 824 534 650 C 356 782 174 794 106 708 C 54 642 64 560 100 502 Z"
+      fill="url(#swoosh-bottom-grad)"
+    />
+  </g>
+  <g id="layer-cage-back">
+      <g opacity="0.82">
+        <line x1="194" y1="622" x2="298" y2="672" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="193.4" y1="623.3" x2="297.4" y2="673.3" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="298" y1="672" x2="392" y2="608" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="298.8" y1="673.2" x2="392.8" y2="609.2" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="465" y1="376" x2="405" y2="304" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="466.1" y1="375.1" x2="406.1" y2="303.1" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="405" y1="304" x2="295" y2="248" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="405.6" y1="302.8" x2="295.6" y2="246.8" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="175" y1="294" x2="132" y2="444" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="173.7" y1="293.6" x2="130.7" y2="443.6" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="108" y1="358" x2="132" y2="444" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="106.7" y1="358.4" x2="130.7" y2="444.4" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="132" y1="444" x2="114" y2="514" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="130.6" y1="443.7" x2="112.6" y2="513.7" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="295" y1="248" x2="368" y2="348" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="293.9" y1="248.8" x2="366.9" y2="348.8" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="405" y1="304" x2="368" y2="348" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="403.9" y1="303.1" x2="366.9" y2="347.1" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="368" y1="348" x2="425" y2="456" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="366.8" y1="348.7" x2="423.8" y2="456.7" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="194" y1="622" x2="392" y2="608" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="194.1" y1="623.4" x2="392.1" y2="609.4" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="175" y1="294" x2="114" y2="514" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="173.7" y1="293.6" x2="112.7" y2="513.6" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="295" y1="248" x2="425" y2="456" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="293.8" y1="248.7" x2="423.8" y2="456.7" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="132" y1="444" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="131.7" y1="445.4" x2="284.7" y2="479.4" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="298" y1="672" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="299.4" y1="671.9" x2="286.4" y2="477.9" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="452" y1="558" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="452.6" y1="556.7" x2="285.6" y2="476.7" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.82">
+        <line x1="405" y1="304" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="6.5" stroke-linecap="round" />
+        <line x1="403.8" y1="303.2" x2="283.8" y2="477.2" stroke="url(#rod-highlight)" stroke-width="2.2" stroke-linecap="round" />
+      </g>
+      <g opacity="0.88">
+        <circle cx="132" cy="444" r="17" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="126.6" cy="438.6" rx="5.8" ry="4.2" transform="rotate(-28 126.6 438.6)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="0.88">
+        <circle cx="298" cy="672" r="19" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="291.9" cy="665.9" rx="6.5" ry="4.7" transform="rotate(-28 291.9 665.9)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="0.88">
+        <circle cx="405" cy="304" r="17" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="399.6" cy="298.6" rx="5.8" ry="4.2" transform="rotate(-28 399.6 298.6)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="0.88">
+        <circle cx="368" cy="348" r="13" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="363.8" cy="343.8" rx="4.4" ry="3.2" transform="rotate(-28 363.8 343.8)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+  </g>
+  <g id="layer-core-sphere">
+    <circle cx="285" cy="478" r="112" fill="url(#core-metal)" stroke="#687484" stroke-width="1.2" />
+    <!-- Subtle inner specular crescent & rim reflection -->
+    <g clip-path="url(#core-clip)">
+      <ellipse cx="242" cy="422" rx="68" ry="48" transform="rotate(-24 242 422)" fill="#FFFFFF" opacity="0.52" />
+      <path d="M 180 526 C 218 576 298 594 366 558 C 324 584 236 578 186 534 Z" fill="#FFFFFF" opacity="0.35" />
+    </g>
+    <g id="layer-bi-monogram">
+      <text
+        x="285"
+        y="514"
+        text-anchor="middle"
+        fill="#002B64"
+        font-family="'Plus Jakarta Sans', 'Outfit', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="112"
+        font-weight="800"
+        letter-spacing="-2"
+      >Bi</text>
+    </g>
+  </g>
+  <g id="layer-cage-front">
+      <g opacity="1">
+        <line x1="295" y1="248" x2="175" y2="294" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="294.5" y1="246.7" x2="174.5" y2="292.7" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="175" y1="294" x2="108" y2="358" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="174.0" y1="293.0" x2="107.0" y2="357.0" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="108" y1="358" x2="114" y2="514" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="106.6" y1="358.1" x2="112.6" y2="514.1" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="114" y1="514" x2="194" y2="622" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="112.9" y1="514.8" x2="192.9" y2="622.8" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="392" y1="608" x2="452" y2="558" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="392.9" y1="609.1" x2="452.9" y2="559.1" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="452" y1="558" x2="425" y2="456" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="453.4" y1="557.6" x2="426.4" y2="455.6" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="425" y1="456" x2="465" y2="376" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="426.3" y1="456.6" x2="466.3" y2="376.6" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="392" y1="608" x2="425" y2="456" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="393.4" y1="608.3" x2="426.4" y2="456.3" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="295" y1="248" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="293.6" y1="247.9" x2="283.6" y2="477.9" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="175" y1="294" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="173.8" y1="294.7" x2="283.8" y2="478.7" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="114" y1="514" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="114.3" y1="515.4" x2="285.3" y2="479.4" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="194" y1="622" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="195.2" y1="622.7" x2="286.2" y2="478.7" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="392" y1="608" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="393.1" y1="607.1" x2="286.1" y2="477.1" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <line x1="425" y1="456" x2="285" y2="478" stroke="url(#rod-shadow)" stroke-width="9.5" stroke-linecap="round" />
+        <line x1="424.8" y1="454.6" x2="284.8" y2="476.6" stroke="url(#rod-highlight)" stroke-width="3.2" stroke-linecap="round" />
+      </g>
+      <g opacity="1">
+        <circle cx="295" cy="248" r="25" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="287.0" cy="240.0" rx="8.5" ry="6.1" transform="rotate(-28 287.0 240.0)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="175" cy="294" r="25" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="167.0" cy="286.0" rx="8.5" ry="6.1" transform="rotate(-28 167.0 286.0)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="108" cy="358" r="22" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="101.0" cy="351.0" rx="7.5" ry="5.4" transform="rotate(-28 101.0 351.0)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="114" cy="514" r="23" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="106.6" cy="506.6" rx="7.8" ry="5.6" transform="rotate(-28 106.6 506.6)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="194" cy="622" r="25" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="186.0" cy="614.0" rx="8.5" ry="6.1" transform="rotate(-28 186.0 614.0)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="392" cy="608" r="23" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="384.6" cy="600.6" rx="7.8" ry="5.6" transform="rotate(-28 384.6 600.6)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="452" cy="558" r="20" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="445.6" cy="551.6" rx="6.8" ry="4.9" transform="rotate(-28 445.6 551.6)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="425" cy="456" r="27" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="416.4" cy="447.4" rx="9.2" ry="6.6" transform="rotate(-28 416.4 447.4)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+      <g opacity="1">
+        <circle cx="465" cy="376" r="19" fill="url(#sphere-metal)" stroke="#4B5665" stroke-width="0.9" />
+        <ellipse cx="458.9" cy="369.9" rx="6.5" ry="4.7" transform="rotate(-28 458.9 369.9)" fill="#FFFFFF" opacity="0.88" />
+      </g>
+  </g>
+  <g id="layer-wordmark">
+    <text
+      x="546"
+      y="526"
+      fill="#FFFFFF"
+      font-family="'Plus Jakarta Sans', 'Outfit', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+      font-size="228"
+      font-weight="800"
+      letter-spacing="-7"
+      textLength="756"
+      lengthAdjust="spacingAndGlyphs"
+    >Bismut</text>
+  </g>
+  <g id="layer-medical-cross">
+    <circle cx="1406" cy="456" r="82" fill="url(#cross-circle-grad)" />
+    <!-- Crisp white medical plus cross -->
+    <path
+      d="M 1390 404 H 1422 A 5 5 0 0 1 1427 409 V 440 H 1458 A 5 5 0 0 1 1463 445 V 477 A 5 5 0 0 1 1458 482 H 1427 V 513 A 5 5 0 0 1 1422 518 H 1390 A 5 5 0 0 1 1385 513 V 482 H 1354 A 5 5 0 0 1 1349 477 V 445 A 5 5 0 0 1 1354 440 H 1385 V 409 A 5 5 0 0 1 1390 404 Z"
+      fill="#FFFFFF"
+    />
+  </g>
+  <g id="layer-divider">
+    <rect x="550" y="558" width="938" height="9" rx="4.5" fill="url(#divider-grad)" />
+  </g>
+  <g id="layer-subtitle">
+    <text
+      x="552"
+      y="666"
+      fill="#FFFFFF"
+      font-family="'DM Sans', 'Plus Jakarta Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+      font-size="94"
+      font-weight="500"
+      textLength="934"
+      lengthAdjust="spacingAndGlyphs"
+    >Nanomedicamentos</text>
+  </g>
+</svg>
