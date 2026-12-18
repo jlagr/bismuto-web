@@ -52,9 +52,11 @@ export async function Footer({ locale }: { locale: Locale }) {
             </ul>
           </div>
         </div>
-        <div className="f-sanitario">
-          <BrandText text={settings.sanitaryNotice} />
-        </div>
+        {settings.sanitaryNotice && (
+          <div className="f-sanitario">
+            <BrandText text={settings.sanitaryNotice} />
+          </div>
+        )}
         <div className="f-legal">
           <span>
             © {new Date().getFullYear()} <Brand />

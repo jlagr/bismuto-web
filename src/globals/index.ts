@@ -51,8 +51,8 @@ export const SiteSettings: GlobalConfig = {
               name: 'sanitaryNotice',
               label: 'Aviso sanitario (pie de página)',
               type: 'textarea',
-              required: true,
               localized: true,
+              admin: { description: 'Opcional. Si se deja vacío, no se muestra en el pie de página.' },
             },
             {
               name: 'researchDisclaimer',

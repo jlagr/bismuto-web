@@ -431,8 +431,6 @@ async function seedGlobals(payload: Payload, img: Record<string, number>) {
       phone: '',
       whatsapp: '',
       address: '',
-      sanitaryNotice:
-        'Los desarrollos presentados se encuentran en etapa de investigación y con registro sanitario en trámite. No están disponibles para su venta ni uso clínico. La información de este sitio tiene fines científicos y divulgativos.',
       researchDisclaimer:
         'Información con fines científicos y divulgativos. Resultados obtenidos en modelos celulares y animales. Los desarrollos de Bismuto Nanomedicamentos no cuentan aún con registro sanitario y no están disponibles para su venta ni uso clínico.',
       developmentDisclaimer:
@@ -445,8 +443,6 @@ async function seedGlobals(payload: Payload, img: Record<string, number>) {
     context: ctx,
     data: {
       responseTime: 'Reply within 2 business days',
-      sanitaryNotice:
-        'The developments shown are at the research stage, with health registration in process. They are not available for sale or clinical use. The information on this site is for scientific and informational purposes.',
       researchDisclaimer:
         'Information for scientific and informational purposes. Results obtained in cell and animal models. Bismuto Nanomedicamentos developments do not yet have health registration and are not available for sale or clinical use.',
       developmentDisclaimer:

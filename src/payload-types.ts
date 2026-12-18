@@ -815,7 +815,10 @@ export interface SiteSetting {
         id?: string | null;
       }[]
     | null;
-  sanitaryNotice: string;
+  /**
+   * Opcional. Si se deja vacío, no se muestra en el pie de página.
+   */
+  sanitaryNotice?: string | null;
   researchDisclaimer: string;
   developmentDisclaimer: string;
   updatedAt?: string | null;
