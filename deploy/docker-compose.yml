@@ -8,6 +8,8 @@
 services:
   web:
     image: ${WEB_IMAGE:-ghcr.io/jlagr/bismuto-web:latest}
+    # Descarga siempre la imagen al desplegar; si no, Docker reutiliza la "latest" que ya tiene en el VPS.
+    pull_policy: always
     restart: unless-stopped
     depends_on:
       db:
